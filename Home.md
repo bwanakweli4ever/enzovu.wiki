@@ -186,7 +186,7 @@ Get help and connect with other Enzovu developers.
 - **[[Performance Issues](https://claude.ai/chat/Performance-Issues)](Performance-Issues)** - Diagnosing performance problems
 
 ### Community
-- **[[GitHub Discussions](https://github.com/yourusername/enzovu/discussions)](https://github.com/yourusername/enzovu/discussions)** - Ask questions and share ideas
+- **[[GitHub Discussions](https://github.com/bwanakweli4ever/enzovu/discussions)](https://github.com/yourusername/enzovu/discussions)** - Ask questions and share ideas
 - **[[Discord Server](https://claude.ai/chat/Community-Discord)](Community-Discord)** - Real-time chat with developers
 - **[[Newsletter](https://claude.ai/chat/Newsletter)](Newsletter)** - Stay updated with Enzovu news
 - **[[Blog](https://claude.ai/chat/Blog)](Blog)** - Framework updates and tutorials
